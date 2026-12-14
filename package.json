@@ -5,7 +5,7 @@
   "description": "ChangeGuard AI \u2014 analyze Git changes and report risk, impact, and test gaps.",
   "license": "MIT",
   "type": "module",
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "engines": {
     "node": ">=20"
   },
